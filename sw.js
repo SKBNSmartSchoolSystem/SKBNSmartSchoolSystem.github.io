@@ -1,6 +1,6 @@
 /* Service worker 4S: simpan kulit aplikasi supaya pembuka & halaman "tiada internet" sentiasa keluar.
    Sistem 4S sendiri (script.google.com) tidak disimpan — sentiasa data terkini. */
-const VERSI = "4s-v1";
+const VERSI = "4s-v2";
 const KULIT = ["./", "./index.html", "./guru/", "./guru/index.html", "./guru/manifest.json", "./ibubapa/", "./ibubapa/index.html", "./ibubapa/manifest.json",
   "./ikon/ikon-192.png", "./ikon/ikon-512.png", "./ikon/ikon-maskable-512.png", "./ikon/apple-touch-icon.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(VERSI).then(c => c.addAll(KULIT)).then(() => self.skipWaiting())); });
